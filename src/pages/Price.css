@@ -1,0 +1,59 @@
+.pricePage{
+height:100vh;
+background:url("https://png.pngtree.com/thumb_back/fw800/background/20250903/pngtree-multifunction-printer-with-flying-papers-in-office-setting-image_18658106.webp");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.priceCard{
+width:420px;
+background:rgba(255,255,255,0.8);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:18px;
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.priceCard h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+margin:12px 0;
+font-size:16px;
+}
+
+.total{
+font-weight:700;
+font-size:18px;
+border-top:1px solid #ccc;
+padding-top:10px;
+}
+
+.btnRow{
+display:flex;
+justify-content:space-between;
+margin-top:20px;
+}
+
+.backBtn{
+padding:10px 20px;
+border:none;
+border-radius:10px;
+background:#94a3b8;
+color:white;
+}
+
+.payBtn{
+padding:10px 20px;
+border:none;
+border-radius:10px;
+background:linear-gradient(90deg,#2563eb,#9333ea);
+color:white;
+}

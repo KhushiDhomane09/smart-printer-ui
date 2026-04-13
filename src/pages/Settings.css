@@ -1,0 +1,60 @@
+.settingsPage{
+height:100vh;
+background:url("https://png.pngtree.com/thumb_back/fw800/background/20250903/pngtree-multifunction-printer-with-flying-papers-in-office-setting-image_18658106.webp");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.settingsCard{
+width:420px;
+background:rgba(255,255,255,0.8);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:18px;
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+display:flex;
+flex-direction:column;
+}
+
+.settingsCard h2{
+text-align:center;
+margin-bottom:15px;
+}
+
+.settingsCard label{
+margin-top:10px;
+font-weight:600;
+}
+
+.settingsCard input,
+.settingsCard select{
+padding:8px;
+margin-top:5px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+.btnRow{
+display:flex;
+justify-content:space-between;
+margin-top:20px;
+}
+
+.backBtn{
+padding:10px 20px;
+border:none;
+border-radius:10px;
+background:#94a3b8;
+color:white;
+}
+
+.nextBtn{
+padding:10px 20px;
+border:none;
+border-radius:10px;
+background:linear-gradient(90deg,#2563eb,#9333ea);
+color:white;
+}
